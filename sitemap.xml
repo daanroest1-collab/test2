@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Vervang de base URL door je eigen GitHub Pages URL -->
+  <url><loc>https://<jouw-gebruikersnaam>.github.io/<reponaam>/index.html</loc></url>
+  <url><loc>https://<jouw-gebruikersnaam>.github.io/<reponaam>/products.html</loc></url>
+  <url><loc>https://<jouw-gebruikersnaam>.github.io/<reponaam>/product-auroraflex.html</loc></url>
+  <url><loc>https://<jouw-gebruikersnaam>.github.io/<reponaam>/product-thermaflow.html</loc></url>
+  <url><loc>https://<jouw-gebruikersnaam>.github.io/<reponaam>/product-orbitstand.html</loc></url>
+</urlset>
